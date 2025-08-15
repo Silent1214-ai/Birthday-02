@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday, Beautiful! 🎉</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Surprise Opening Animation -->
+    <div class="surprise-overlay" id="surpriseOverlay">
+        <div class="surprise-content">
+            <div class="surprise-hearts">
+                <div class="big-heart">💚</div>
+                <div class="floating-surprise-hearts">
+                    <span>💕</span>
+                    <span>🌸</span>
+                    <span>💚</span>
+                    <span>🦋</span>
+                    <span>💖</span>
+                </div>
+            </div>
+            <h1 class="surprise-text">Surprise!</h1>
+            <p class="surprise-message">Someone special has a birthday today! 🎉</p>
+            <button class="reveal-btn" id="revealBtn">Tap to Reveal ✨</button>
+        </div>
+    </div>
+
+    <!-- Background Music (handled by Web Audio API in JavaScript) -->
+
+    <!-- Music Control -->
+    <div class="music-control">
+        <button id="musicToggle" class="music-btn">
+            <i class="fas fa-music"></i>
+        </button>
+    </div>
+
+    <!-- Header Section -->
+    <header class="hero-section">
+        <div class="floating-hearts">
+            <div class="heart">💚</div>
+            <div class="heart">🌿</div>
+            <div class="heart">💚</div>
+            <div class="heart">🌿</div>
+            <div class="heart">💚</div>
+        </div>
+        
+        <div class="hero-content">
+            <div class="birthday-crown">
+                <svg viewBox="0 0 100 50" class="crown-svg">
+                    <polygon points="10,40 20,10 30,25 40,5 50,25 60,10 70,25 80,5 90,40" fill="#8FBC8F" stroke="#556B2F" stroke-width="2"/>
+                    <circle cx="20" cy="10" r="3" fill="#F5F5DC"/>
+                    <circle cx="40" cy="5" r="3" fill="#F5F5DC"/>
+                    <circle cx="60" cy="10" r="3" fill="#F5F5DC"/>
+                    <circle cx="80" cy="5" r="3" fill="#F5F5DC"/>
+                </svg>
+            </div>
+            
+            <h1 class="main-title">
+                <span class="title-line">Happy Birthday</span>
+                <span class="title-name">Beautiful! 🎂</span>
+            </h1>
+            
+            <div class="cute-couple">
+                <div class="couple-container">
+                    <div class="character boy">
+                        <div class="head"></div>
+                        <div class="body"></div>
+                        <div class="arms"></div>
+                        <div class="legs"></div>
+                        <div class="heart-gift">💚</div>
+                    </div>
+                    <div class="character girl">
+                        <div class="head"></div>
+                        <div class="body"></div>
+                        <div class="arms"></div>
+                        <div class="legs"></div>
+                        <div class="birthday-hat"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Birthday Messages Section -->
+    <section class="messages-section">
+        <div class="container">
+            <h2 class="section-title">Special Messages Just For You 💌</h2>
+            
+            <div class="message-cards">
+                <div class="message-card">
+                    <div class="card-icon">🌸</div>
+                    <h3>You're Amazing</h3>
+                    <p>Every day with you feels like a celebration. Your smile lights up my world brighter than any birthday candle ever could!</p>
+                </div>
+                
+                <div class="message-card">
+                    <div class="card-icon">🦋</div>
+                    <h3>My Sunshine</h3>
+                    <p>You bring so much joy and laughter into my life. Today we celebrate the wonderful person you are and all the happiness you bring!</p>
+                </div>
+                
+                <div class="message-card">
+                    <div class="card-icon">🌿</div>
+                    <h3>Forever & Always</h3>
+                    <p>On your special day, I want you to know how grateful I am to have you in my life. Here's to many more birthdays together!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Cake Section -->
+    <section class="cake-section">
+        <div class="container">
+            <h2 class="section-title">Make a Wish! 🕯️</h2>
+            
+            <div class="birthday-cake">
+                <div class="cake-base">
+                    <div class="cake-layer layer-1"></div>
+                    <div class="cake-layer layer-2"></div>
+                    <div class="cake-layer layer-3"></div>
+                </div>
+                
+                <div class="candles">
+                    <div class="candle" data-candle="1">
+                        <div class="flame"></div>
+                        <div class="wick"></div>
+                    </div>
+                    <div class="candle" data-candle="2">
+                        <div class="flame"></div>
+                        <div class="wick"></div>
+                    </div>
+                    <div class="candle" data-candle="3">
+                        <div class="flame"></div>
+                        <div class="wick"></div>
+                    </div>
+                </div>
+                
+                <div class="cake-decorations">
+                    <div class="decoration flower">🌸</div>
+                    <div class="decoration leaf">🌿</div>
+                    <div class="decoration flower">🌸</div>
+                </div>
+            </div>
+            
+            <button class="blow-candles-btn" id="blowCandles">
+                <i class="fas fa-wind"></i> Blow the Candles!
+            </button>
+            
+            <div class="wish-message" id="wishMessage">
+                <h3>🌟 Your wish has been made! 🌟</h3>
+                <p>May all your dreams come true this year!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Photo Gallery Section -->
+    <section class="gallery-section">
+        <div class="container">
+            <h2 class="section-title">Our Beautiful Memories 📸</h2>
+            
+            <div class="photo-grid">
+                <div class="photo-frame">
+                    <div class="real-photo">
+                        <img src="Cute Drawing.jpg" alt="Cute Drawing" class="gallery-image">
+                        <div class="photo-overlay">
+                            <p>Adorable Art 🎨</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="photo-frame">
+                    <div class="real-photo">
+                        <img src="Cute Drawing (1).jpg" alt="Cute Drawing 1" class="gallery-image">
+                        <div class="photo-overlay">
+                            <p>Sweet Moments 💕</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="photo-frame">
+                    <div class="real-photo">
+                        <img src="fofos-love.jpg" alt="Cute Together" class="gallery-image">
+                        <div class="photo-overlay">
+                            <p>Fofos Together ♥️</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="photo-frame">
+                    <div class="real-photo">
+                        <img src="coffee-3.jpg" alt="Coffee Time" class="gallery-image">
+                        <div class="photo-overlay">
+                            <p>Coffee Dates ☕</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="photo-frame">
+                    <div class="real-photo">
+                        <img src="Cute Drawing (2).jpg" alt="Cute Drawing 2" class="gallery-image">
+                        <div class="photo-overlay">
+                            <p>Beautiful Art 🌸</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="photo-frame">
+                    <div class="real-photo">
+                        <img src="coffee-4.jpg" alt="More Coffee" class="gallery-image">
+                        <div class="photo-overlay">
+                            <p>Cozy Moments ☕</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Love Notes Section -->
+    <section class="love-notes-section">
+        <div class="container">
+            <h2 class="section-title">Reasons Why You're Special 💝</h2>
+            
+            <div class="notes-container">
+                <div class="love-note">
+                    <div class="note-number">1</div>
+                    <p>Your laugh is the most beautiful sound in the world</p>
+                </div>
+                
+                <div class="love-note">
+                    <div class="note-number">2</div>
+                    <p>You make ordinary moments feel magical</p>
+                </div>
+                
+                <div class="love-note">
+                    <div class="note-number">3</div>
+                    <p>Your kindness touches everyone around you</p>
+                </div>
+                
+                <div class="love-note">
+                    <div class="note-number">4</div>
+                    <p>You're my favorite person to share adventures with</p>
+                </div>
+                
+                <div class="love-note">
+                    <div class="note-number">5</div>
+                    <p>Every day with you is a gift I treasure</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="cute-animals">
+                    <div class="animal">🐰</div>
+                    <div class="animal">🦋</div>
+                    <div class="animal">🐱</div>
+                    <div class="animal">🐼</div>
+                </div>
+                
+                <p class="footer-message">
+                    Made with 💚 for the most amazing person in the world
+                </p>
+                
+                <div class="birthday-year">
+                    <span id="currentYear"></span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
